@@ -1,0 +1,16 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+data/
+!data/.gitkeep
+*.db
+*.db-shm
+*.db-wal
+*.wav
+*.m4a
+*.webm
+*.mp4
+*.mp3
+.venv/
+venv/
